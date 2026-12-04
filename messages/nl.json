@@ -1542,7 +1542,7 @@
     "commandLine": "Command Line",
     "extension": "Extensie",
     "setupPrivateServer": "Deploy je privéserver",
-    "beStargazer": "Word de {count}{ordinal} stargazer op GitHub",
+    "beStargazer": "Word de {count}e stargazer op GitHub",
     "ourHistory": "Lees meer over onze geschiedenis",
     "browsePrompts": "Prompts bekijken",
     "viewFeed": "Feed bekijken",
@@ -3027,6 +3027,16 @@
         "privateByDefault": "Standaard privé",
         "sameLink": "Zelfde link bij updates",
         "versionHistory": "Versiegeschiedenis"
+      }
+    },
+    "soundboost": {
+      "label": "AI-muziekvideogenerator",
+      "description": "Upload je nummer en krijg een muziekvideo die ervoor gemaakt is.",
+      "cta": "Probeer een gratis storyboard",
+      "features": {
+        "beat": "Montage op de beat",
+        "lipSync": "Lipsync",
+        "fullLength": "Volledige lengte"
       }
     }
   }
