@@ -1542,7 +1542,7 @@
     "commandLine": "Komanda Sətri",
     "extension": "Uzantı",
     "setupPrivateServer": "Şəxsi Serverinizi Qurun",
-    "beStargazer": "GitHub-da {count}{ordinal} ulduz verən olun",
+    "beStargazer": "GitHub-da {count} nömrəli ulduz verən olun",
     "ourHistory": "Tariximiz haqqında daha çox oxuyun",
     "browsePrompts": "Promptlara Bax",
     "viewFeed": "Lentə Bax",
@@ -3036,6 +3036,16 @@
         "privateByDefault": "Defolt olaraq gizli",
         "sameLink": "Yeniləmələr üçün eyni keçid",
         "versionHistory": "Versiya tarixçəsi"
+      }
+    },
+    "soundboost": {
+      "label": "Süni intellektli musiqi videosu generatoru",
+      "description": "Mahnınızı yükləyin və onun üçün hazırlanmış musiqi videosu alın.",
+      "cta": "Pulsuz storyboard sınayın",
+      "features": {
+        "beat": "Ritmə uyğun montaj",
+        "lipSync": "Dodaq sinxronu",
+        "fullLength": "Tam uzunluq"
       }
     }
   }

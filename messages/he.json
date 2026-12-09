@@ -1542,7 +1542,7 @@
     "commandLine": "שורת פקודה",
     "extension": "תוסף",
     "setupPrivateServer": "הקם שרת פרטי משלך",
-    "beStargazer": "היה הכוכב ה-{count}{ordinal} ב-GitHub",
+    "beStargazer": "היה הכוכב ה-{count} ב-GitHub",
     "ourHistory": "קרא עוד על ההיסטוריה שלנו",
     "browsePrompts": "עיין בפרומפטים",
     "viewFeed": "צפה בפיד",
@@ -3020,6 +3020,16 @@
         "privateByDefault": "פרטי כברירת מחדל",
         "sameLink": "אותו קישור לעדכונים",
         "versionHistory": "היסטוריית גרסאות"
+      }
+    },
+    "soundboost": {
+      "label": "מחולל קליפים מבוסס AI",
+      "description": "העלו את השיר שלכם וקבלו קליפ שנעשה בשבילו.",
+      "cta": "נסו סטוריבורד בחינם",
+      "features": {
+        "beat": "עריכה לפי הקצב",
+        "lipSync": "סנכרון שפתיים",
+        "fullLength": "באורך מלא"
       }
     }
   }
